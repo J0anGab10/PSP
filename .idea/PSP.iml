@@ -21,6 +21,9 @@
       <sourceFolder url="file://$MODULE_DIR$/Unidad 3 CRed/Tarea1/java/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Unidad 3 CRed/Tarea2/java/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Unidad 3 CRed/Tarea3/java/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Unidad 3 CRed/Examen_Votacion_UDP-v3/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Unidad 3 CRed/Examen_Votacion_UDP-v4/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Unidad 3 CRed/Examen_Votacion_UDP/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
